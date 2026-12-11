@@ -1,0 +1,105 @@
+:root {
+  --sky: #70c5ce;
+  --ink: #2d2a26;
+  --paper: #fff8e8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--paper);
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #9ee4ec 0%, transparent 55%),
+    linear-gradient(180deg, #4aa8b5 0%, #2f6f78 100%);
+}
+
+.app {
+  width: min(92vw, 420px);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hud h1 {
+  font-size: 1.65rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.18);
+}
+
+.hint {
+  margin-top: 4px;
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.88;
+}
+
+.stage {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.28),
+    0 0 0 6px #f4d27a;
+  background: var(--sky);
+  aspect-ratio: 400 / 640;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0 0 18%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  text-align: center;
+  padding: 20px;
+}
+
+.overlay-title {
+  font-size: 2.1rem;
+  color: #fff;
+  -webkit-text-stroke: 5px #543847;
+  paint-order: stroke fill;
+  letter-spacing: 0.02em;
+}
+
+.overlay-score {
+  margin-top: 8px;
+  font-size: 1.15rem;
+  color: #fff8e8;
+  text-shadow: 0 2px 0 #543847;
+}
+
+.overlay-sub {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #fff8e8;
+  text-shadow: 0 2px 0 rgba(84, 56, 71, 0.8);
+}
+
+.hidden {
+  display: none;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>Flappy Bird</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐦</text></svg>" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hud">
+        <h1>Flappy Bird</h1>
+        <p class="hint">Tap, click, or press Space</p>
+      </header>
+      <div class="stage">
+        <canvas id="game" width="400" height="640" aria-label="Flappy Bird game"></canvas>
+        <div id="overlay" class="overlay">
+          <p id="overlay-title" class="overlay-title">Get Ready</p>
+          <p id="overlay-score" class="overlay-score hidden"></p>
+          <p id="overlay-sub" class="overlay-sub">Flap to start</p>
+        </div>
+      </div>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
