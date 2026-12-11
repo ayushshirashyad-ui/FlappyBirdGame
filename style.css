@@ -33,18 +33,76 @@ body {
   gap: 14px;
 }
 
+.hud-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
 .hud h1 {
   font-size: 1.65rem;
   letter-spacing: 0.04em;
-  text-align: center;
   text-shadow: 0 2px 0 rgba(0, 0, 0, 0.18);
 }
 
+.mode-switch {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(45, 42, 38, 0.28);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.mode-btn {
+  border: 0;
+  background: transparent;
+  color: rgba(255, 248, 232, 0.85);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 5px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+
+.mode-btn:hover {
+  color: #fff;
+}
+
+.mode-btn.active {
+  background: #f4d27a;
+  color: var(--ink);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
 .hint {
-  margin-top: 4px;
+  margin-top: 8px;
   text-align: center;
-  font-size: 0.9rem;
-  opacity: 0.88;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  opacity: 0.94;
+}
+
+.p-tag {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.78rem;
+  vertical-align: 1px;
+  margin-right: 3px;
+}
+
+.p1-tag {
+  background: #f5d76e;
+  color: #2d2a26;
+}
+
+.p2-tag {
+  background: #ff6b6b;
+  color: #fff;
 }
 
 .stage {
@@ -88,9 +146,17 @@ canvas {
 
 .overlay-score {
   margin-top: 8px;
-  font-size: 1.15rem;
+  font-size: 1.2rem;
+  font-weight: 700;
   color: #fff8e8;
   text-shadow: 0 2px 0 #543847;
+}
+
+.overlay-meta {
+  margin-top: 4px;
+  font-size: 0.95rem;
+  color: #f4d27a;
+  text-shadow: 0 2px 0 rgba(84, 56, 71, 0.85);
 }
 
 .overlay-sub {
